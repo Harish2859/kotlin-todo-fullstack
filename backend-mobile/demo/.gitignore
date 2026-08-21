@@ -1,0 +1,22 @@
+# Root .gitignore
+.idea/
+*.iml
+.DS_Store
+.env
+
+# Gradle / Build
+.gradle/
+build/
+bin/
+out/
+*/build/
+*/out/
+
+# Android specific
+.cxx/
+local.properties
+*.apk
+*.aab
+
+# Docker
+docker-compose.override.yml
